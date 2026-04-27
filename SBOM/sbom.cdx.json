@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-StackTrace"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Devel-StackTrace",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-StackTrace"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:2.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "70f2ade8b3b2daddc02a70feba7c78dc6d21628c2743d9bee49f2f1eb9a813dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f5138e30da745557a7c72f4d6d1e9fe965ff7a5c2282b056f51b27f406365944"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-StackTrace@2.05-1?epoch=1",
+      "type": "library",
+      "version": "2.05-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "63cb6196e986a7e578c4d28b3c780e7194835bfc78b68eeb8f00599d4444888c"
+        }
+      ],
+      "name": "Devel-StackTrace-2.05.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/Devel-StackTrace-2.05.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-StackTrace-2.05.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-StackTrace"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Devel-StackTrace",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-StackTrace"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:2.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "70f2ade8b3b2daddc02a70feba7c78dc6d21628c2743d9bee49f2f1eb9a813dc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f5138e30da745557a7c72f4d6d1e9fe965ff7a5c2282b056f51b27f406365944"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-StackTrace@2.05-1?epoch=1",
+      "type": "library",
+      "version": "2.05-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Devel-StackTrace-2.05.tar.gz",
+      "gost12": "8fe202d5807439a1f3af25dbbe38c1f03dce3531f5e55f22e492e467b5986222",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Devel-StackTrace-2.05.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/Devel-StackTrace-2.05.tar.gz",
+      "sha256": "63cb6196e986a7e578c4d28b3c780e7194835bfc78b68eeb8f00599d4444888c",
+      "size": 41366,
+      "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/Devel-StackTrace-2.05.tar.gz",
+      "wanted": "Devel-StackTrace-2.05.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Devel-StackTrace",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:2.05-1",
+    "name": "perl-Devel-StackTrace",
+    "release": "1",
+    "version": "2.05"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Devel-StackTrace.spec",
+    "gost12": "e26b5c8d99396124af105611f47371b0c9772d85ce6eecb40bbdc58b3c1b962b",
+    "preprocessed_sha256": "fda6623c0b94257812010de3f1eb115d1ae7ce9c637c2488cd1101866db45539",
+    "sha256": "70f2ade8b3b2daddc02a70feba7c78dc6d21628c2743d9bee49f2f1eb9a813dc"
+  }
+}

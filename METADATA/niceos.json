@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-devel-stacktrace:perl-devel-stacktrace:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(File::Spec)",
+      "perl(Scalar::Util)",
+      "perl(Test::Harness)",
+      "perl(Test::More) >= 0.96",
+      "perl(base)",
+      "perl(bytes)",
+      "perl(overload)",
+      "perl(strict)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Devel-StackTrace@2.05-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f5138e30da745557a7c72f4d6d1e9fe965ff7a5c2282b056f51b27f406365944",
+  "metadata_format": 2,
+  "package_dir": "perl-Devel-StackTrace",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Devel-StackTrace.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Devel-StackTrace-2.05.tar.gz",
+        "gost12": "8fe202d5807439a1f3af25dbbe38c1f03dce3531f5e55f22e492e467b5986222",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Devel-StackTrace-2.05.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/Devel-StackTrace-2.05.tar.gz",
+        "sha256": "63cb6196e986a7e578c4d28b3c780e7194835bfc78b68eeb8f00599d4444888c",
+        "size": 41366,
+        "token": "https://cpan.metacpan.org/authors/id/D/DR/DROLSKY/Devel-StackTrace-2.05.tar.gz",
+        "wanted": "Devel-StackTrace-2.05.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:2.05-1",
+    "gost12": "e26b5c8d99396124af105611f47371b0c9772d85ce6eecb40bbdc58b3c1b962b",
+    "license": "Artistic-2.0",
+    "name_tag": "perl-Devel-StackTrace",
+    "preprocessed_sha256": "fda6623c0b94257812010de3f1eb115d1ae7ce9c637c2488cd1101866db45539",
+    "release": "1",
+    "sha256": "70f2ade8b3b2daddc02a70feba7c78dc6d21628c2743d9bee49f2f1eb9a813dc",
+    "summary": "Stack trace and stack frame objects for Perl",
+    "url": "https://metacpan.org/release/Devel-StackTrace",
+    "version": "2.05"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
